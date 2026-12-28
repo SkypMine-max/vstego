@@ -198,4 +198,4 @@ walk over redundant bits, an embedded length+checksum header, and
 capacity checking before writing) and extends them to cover video
 carriers and secrets, which OutGuess itself does not support.
 
-Built with assistance from Claude (Anthropic).
+Built with Claude (Anthropic).
