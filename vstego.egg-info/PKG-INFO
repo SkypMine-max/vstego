@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: vstego
+Version: 0.1.0
+Summary: OutGuess-style steganography, generalized to image/video in image/video
+Requires-Python: >=3.10
+Requires-Dist: numpy>=1.24
+Requires-Dist: Pillow>=9.0
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
