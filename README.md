@@ -118,3 +118,8 @@ capacity checking before writing) and extends them to cover video
 carriers and secrets, which OutGuess itself does not support.
 
 Built with assistance from Claude (Anthropic).
+
+## Signature 
+
+RSA key 20D11F7BF1281F4A14FC5AE72A0A42667FDF5FAC
+The ZIP was signed without signature.asc being included. Make sure signature.asc is removed from the ZIP before verifying the signature.
