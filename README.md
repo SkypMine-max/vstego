@@ -122,3 +122,4 @@ Built with assistance from Claude (Anthropic).
 ## Signature 
 
 - RSA key 20D11F7BF1281F4A14FC5AE72A0A42667FDF5FAC
+- the signature.asc can be found as a release to verify the signature
