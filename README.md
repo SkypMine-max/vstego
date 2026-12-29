@@ -83,7 +83,7 @@ vstego reveal -k MyPassphrase -c stego.mkv -o recovered.bin
 
 Options:
 
-* `-k` passphrase. Without it, anyone with vstego can read the secret.
+* `-k` passphrase. Without it, anyone with vstego can read the secret. (not required)
 * `--bit-depth 1-8` low bits used per pixel channel or audio sample
   (default 1). Higher holds more but is easier to see, hear and detect.
   Use the same value for `hide` and `reveal`.
