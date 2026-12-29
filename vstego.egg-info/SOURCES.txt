@@ -1,0 +1,16 @@
+LICENSE
+README.md
+setup.py
+vstego/__init__.py
+vstego/api.py
+vstego/audioio.py
+vstego/cli.py
+vstego/core.py
+vstego/imageio_.py
+vstego/videoio.py
+vstego.egg-info/PKG-INFO
+vstego.egg-info/SOURCES.txt
+vstego.egg-info/dependency_links.txt
+vstego.egg-info/entry_points.txt
+vstego.egg-info/requires.txt
+vstego.egg-info/top_level.txt
